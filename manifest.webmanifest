@@ -1,10 +1,11 @@
 {
-  "name": "Crosslisting Assist Mobile",
+  "name": "Crosslisting Assist",
   "short_name": "Crosslisting",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6f8",
+  "orientation": "any",
+  "background_color": "#f3f5f7",
   "theme_color": "#17212b",
-  "description": "Archivio mobile per annunci crosslisting"
+  "description": "Archivio articoli, fotografie, backup e preparazione multi-piattaforma per iPad"
 }
